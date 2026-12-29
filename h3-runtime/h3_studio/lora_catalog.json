@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "updated": "2026-12-28",
+  "description": "MiniMax H3 Studio 的额外 LoRA 目录。turbo 字段非空表示该 LoRA 的实测配方需要改用指定加速器（fl2v=8步）。auto_for_modes 表示该模式下未手选 LoRA 时自动加载。",
+  "loras": {
+    "h3-realism-people-t2v-i2v-r2v.safetensors": {
+      "label": "写实人像 · Realism People",
+      "category": "画质 / 人像",
+      "modes": ["t2v", "i2v", "ref", "replace"],
+      "trigger": "r34l1sm",
+      "strength": 0.8,
+      "nsfw": false,
+      "notes": "作者：fal。皮肤纹理、眼神、手部与人群更真实。触发词 r34l1sm 放最前；作者建议 1.0，0.6–0.8 更自然。",
+      "source": "https://huggingface.co/fal/MiniMax-H3-Realism-People-LoRA",
+      "min_mb": 124
+    },
+    "wushu_spatial_physics_clean_3000_pruned.safetensors": {
+      "label": "空间物理 · Spatial & Physics",
+      "category": "运动 / 物理",
+      "modes": ["t2v", "i2v"],
+      "trigger": "",
+      "strength": 0.9,
+      "nsfw": false,
+      "notes": "作者：Jojocodex。强化物体重量、惯性与空间关系，适合运动、碰撞、液体与动作镜头。作者建议 0.8–1.0；与 Turbo 兼容。",
+      "source": "https://huggingface.co/Jojocodex/minimax-h3-spatial-physics-lora",
+      "min_mb": 147
+    },
+    "camera_motion_h3_lora_v1_1000_pruned.safetensors": {
+      "label": "运镜控制 · Camera Motion V1（1000 步）",
+      "short_label": "运镜 LoRA · 1000 步",
+      "category": "镜头 / 运镜",
+      "modes": ["t2v", "i2v"],
+      "trigger": "camera motion",
+      "strength": 0.9,
+      "nsfw": false,
+      "notes": "作者：Jojocodex。1000 步 pruned 版；触发词 camera motion 必须位于提示词最开头。作者建议强度 0.8–1.0（0.8 更柔和，1.0 运镜更明确）。与 3000 步版共用同一套 55 条提示词；作者未给出两版权重质量的量化比较。",
+      "source": "https://huggingface.co/Jojocodex/minimax-h3-Camera-Motion-lora",
+      "min_mb": 146
+    },
+    "camera_motion_h3_lora_v1_3000_pruned.safetensors": {
+      "label": "运镜控制 · Camera Motion V1（3000 步）",
+      "short_label": "运镜 LoRA · 3000 步",
+      "category": "镜头 / 运镜",
+      "modes": ["t2v", "i2v"],
+      "trigger": "camera motion",
+      "strength": 0.9,
+      "nsfw": false,
+      "notes": "作者：Jojocodex。3000 步 pruned 版；触发词 camera motion 必须位于提示词最开头。作者建议强度 0.8–1.0（0.8 更柔和，1.0 运镜更明确）。与 1000 步版共用同一套 55 条提示词；作者未给出两版权重质量的量化比较。",
+      "source": "https://huggingface.co/Jojocodex/minimax-h3-Camera-Motion-lora",
+      "min_mb": 147
+    },
+    "minimax_h3_motion_adapter_pilot_r16.safetensors": {
+      "label": "高速运动 · Motion Adapter R16",
+      "category": "运动 / 动作",
+      "modes": ["t2v", "i2v", "ref", "replace"],
+      "trigger": "",
+      "strength": 0.8,
+      "nsfw": false,
+      "notes": "作者：MATLOWAI。轻量 60MB 动作适配器，改善高速运动时的抖动与物体增生；作者表示可迁移到 Ref2VA。建议从 0.75–0.85 起。",
+      "source": "https://huggingface.co/MATLOWAI/MiniMax-H3-Motion-Adapter",
+      "min_mb": 59
+    },
+    "h3_character_swap_v1.5.safetensors": {
+      "label": "人物替换 · Character Swap v1.5",
+      "category": "人物 / 替换",
+      "modes": ["ref", "replace"],
+      "trigger": "",
+      "strength": 1.0,
+      "nsfw": false,
+      "sampler": "er_sde",
+      "scheduler": "normal",
+      "steps": 8,
+      "turbo": "fl2v",
+      "auto_for_modes": ["replace"],
+      "notes": "作者：akatz-ai。实验性人物替换适配器。官方实测配方：Ref2VA 底模 + 本 LoRA 1.0 + FL2V 8步 Turbo 1.0，8 步、CFG 1、er_sde / normal。用法：图1=要保留的人物，图2=目标场景/原画面。",
+      "source": "https://huggingface.co/akatz-ai/MiniMax-H3-Character-Swap-LoRA",
+      "min_mb": 147
+    },
+    "Astro_nsfw.safetensors": {
+      "label": "NSFW 解剖增强 · Astro",
+      "category": "无审查 / 人体",
+      "modes": ["t2v", "i2v", "ref", "replace"],
+      "trigger": "",
+      "strength": 0.85,
+      "nsfw": true,
+      "notes": "作者：RunningHub / 氛围感。提高人体动作与解剖结构一致性，可与非人类对象互动；无需触发词。作者未给固定强度，建议 0.8–1.0 对比。",
+      "source": "https://huggingface.co/RunningHubAI/rh-minimax-h3-astro-nsfw-lora",
+      "min_mb": 283
+    },
+    "AfterMidnight_ref2va_h3_sexytime_rank64-v1.2.safetensors": {
+      "label": "NSFW 成人场景 · AfterMidnight v1.2",
+      "category": "无审查 / 成人",
+      "modes": ["ref", "replace"],
+      "trigger": "",
+      "strength": 1.0,
+      "nsfw": true,
+      "sampler": "euler",
+      "scheduler": "beta",
+      "steps": 4,
+      "notes": "作者：SexGod1979。专为 Ref2VA 训练的成人场景 LoRA（sexytime 风格，动作更连贯），强度 1.0。必须用 euler 采样器 + beta 调度器，否则可能出现音频异常。建议先 5 秒测试音画。",
+      "source": "https://huggingface.co/SexGod1979/AfterMidnight-MiniMax-H3-NSFW",
+      "min_mb": 1135
+    },
+    "H3_Singularity_V3_Enhance_R32_BF16.safetensors": {
+      "label": "画质增强 · Singularity V3 Enhance",
+      "category": "画质 / 细节",
+      "modes": ["t2v", "i2v"],
+      "trigger": "",
+      "strength": 0.5,
+      "nsfw": false,
+      "notes": "作者：t8star。从奇异点 V3 提取的细节/动作/HDR 增强适配器。作者建议从 0.5 起步，与 0、1 对比；不要与权重合并或 Ref2VA 版同时加载。",
+      "source": "https://huggingface.co/t8star/Minimax-h3_Singularity_V3_Loras",
+      "min_mb": 294
+    }
+  }
+}

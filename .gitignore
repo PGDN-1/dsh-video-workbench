@@ -1,0 +1,52 @@
+# 本地运行产物（不进入 Git）
+h3-runtime/data/
+h3-runtime/drafts/
+h3-runtime/logs/
+h3-runtime/cache/
+h3-runtime/models/
+h3-runtime/tools/
+h3-runtime/downloads/
+h3-runtime/tests/
+h3-runtime/screenshots/
+h3-runtime/web/
+h3-runtime/config.json
+h3-runtime/h3_studio/config.json
+h3-runtime/config/comfyui-object-info.json
+
+# Python / Node
+**/__pycache__/
+*.py[cod]
+node_modules/
+
+# 工作台素材与成片
+outputs/
+uploads/
+drafts/
+
+# 视频、模型权重与归档
+*.mp4
+!showcase/*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.safetensors
+*.gguf
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.zip
+*.7z
+
+# 凭据与编辑器
+.env
+.env.*
+*.token
+*.key
+*.pem
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

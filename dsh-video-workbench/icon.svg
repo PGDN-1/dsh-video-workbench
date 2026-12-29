@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="视频工作台">
+  <defs>
+    <linearGradient id="vwGrad" x1="8" y1="6" x2="54" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffb347"/>
+      <stop offset="0.52" stop-color="#ff6b3d"/>
+      <stop offset="1" stop-color="#e0356b"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="58" height="58" rx="16" fill="url(#vwGrad)"/>
+  <rect x="11" y="17" width="42" height="31" rx="7" fill="none" stroke="#fff" stroke-width="3"/>
+  <path d="M25 24.5v16l13-8z" fill="#fff"/>
+  <g fill="#fff">
+    <circle cx="11" cy="25" r="2.2"/><circle cx="11" cy="40" r="2.2"/>
+    <circle cx="53" cy="25" r="2.2"/><circle cx="53" cy="40" r="2.2"/>
+  </g>
+  <path d="M46.5 6.5l1.7 4.3 4.3 1.7-4.3 1.7-1.7 4.3-1.7-4.3-4.3-1.7 4.3-1.7z" fill="#fff"/>
+</svg>

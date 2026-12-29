@@ -1,0 +1,32 @@
+{
+  "name": "@local/dsh-video-workbench",
+  "version": "0.1.0",
+  "private": true,
+  "description": "视频工作台 — 拖入成片，一键 AI 超分、RIFE 补帧与滤镜调色。直接接入 DSH 左侧栏，本地 GPU 推理。",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "lib/*.js",
+    "client.js",
+    "icon.svg",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  }
+}

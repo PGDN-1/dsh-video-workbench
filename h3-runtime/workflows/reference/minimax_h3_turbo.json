@@ -1,0 +1,656 @@
+{
+  "id": "89ad7a0e-ce16-4f7a-b457-32c428b40eb5",
+  "revision": 0,
+  "last_node_id": 80,
+  "last_link_id": 171,
+  "nodes": [
+    {
+      "id": 8,
+      "type": "VAEDecode",
+      "pos": [
+        1038.464663261795,
+        -140.15562367064052
+      ],
+      "size": [
+        225,
+        71.640625
+      ],
+      "flags": {},
+      "order": 7,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 159
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 168
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            166
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.32.0",
+        "Node name for S&R": "VAEDecode"
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 6,
+      "type": "CLIPTextEncode",
+      "pos": [
+        169.06458001859917,
+        -140.2823977363684
+      ],
+      "size": [
+        420.875,
+        162.34375
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 170
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "slot_index": 0,
+          "links": [
+            161
+          ]
+        }
+      ],
+      "title": "CLIP Text Encode (Positive Prompt)",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.32.0",
+        "Node name for S&R": "CLIPTextEncode"
+      },
+      "widgets_values": [
+        "a fox moving quickly in a beautiful winter scenery nature trees sunset tracking camera"
+      ],
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 7,
+      "type": "CLIPTextEncode",
+      "pos": [
+        177.56436591386043,
+        68.3418483060785
+      ],
+      "size": [
+        423.296875,
+        178.625
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 171
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "slot_index": 0,
+          "links": [
+            162
+          ]
+        }
+      ],
+      "title": "CLIP Text Encode (Negative Prompt)",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.32.0",
+        "Node name for S&R": "CLIPTextEncode"
+      },
+      "widgets_values": [
+        "Overexposure, static, blurred details, subtitles, paintings, pictures, still, overall gray, worst quality, low quality, JPEG compression residue, ugly, mutilated, redundant fingers, poorly painted hands, poorly painted faces, deformed, disfigured, deformed limbs, fused fingers, cluttered background, three legs, a lot of people in the background, upside down"
+      ],
+      "color": "#322",
+      "bgcolor": "#533"
+    },
+    {
+      "id": 51,
+      "type": "VAEDecodeAudio",
+      "pos": [
+        1037.861720864651,
+        -20.78073128535177
+      ],
+      "size": [
+        225,
+        53.984375
+      ],
+      "flags": {},
+      "order": 8,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 160
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 169
+        }
+      ],
+      "outputs": [
+        {
+          "name": "AUDIO",
+          "type": "AUDIO",
+          "links": [
+            167
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.32.0",
+        "Node name for S&R": "VAEDecodeAudio"
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 68,
+      "type": "EmptyMiniMaxH3LatentAV",
+      "pos": [
+        679.7989659858497,
+        231.97445926051296
+      ],
+      "size": [
+        292.109375,
+        117.96875
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            163
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.32.0",
+        "Node name for S&R": "EmptyMiniMaxH3LatentAV"
+      },
+      "widgets_values": [
+        1024,
+        576,
+        243
+      ]
+    },
+    {
+      "id": 73,
+      "type": "UnetLoaderGGUFAdvanced",
+      "pos": [
+        543.8469076597547,
+        -420.8560007799525
+      ],
+      "size": [
+        336.09375,
+        169.921875
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            164
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-gguf-loader",
+        "ver": "1.0.1",
+        "Node name for S&R": "UnetLoaderGGUFAdvanced"
+      },
+      "widgets_values": [
+        "minimax_h3_fl2va_turbo_Q6_K.gguf",
+        "target",
+        "float16",
+        true
+      ]
+    },
+    {
+      "id": 75,
+      "type": "KSamplerAdvanced",
+      "pos": [
+        669.4151164039017,
+        -147.00295822030066
+      ],
+      "size": [
+        312.34375,
+        333.984375
+      ],
+      "flags": {},
+      "order": 6,
+      "mode": 0,
+      "showAdvanced": false,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 164
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 161
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 162
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 163
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            159,
+            160
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.32.0",
+        "Node name for S&R": "KSamplerAdvanced"
+      },
+      "widgets_values": [
+        "enable",
+        371981436931658,
+        "randomize",
+        8,
+        1,
+        "res_multistep",
+        "simple",
+        0,
+        10000,
+        "disable"
+      ]
+    },
+    {
+      "id": 77,
+      "type": "CreateVideo",
+      "pos": [
+        1528.6918424554513,
+        -114.52591649363228
+      ],
+      "size": [
+        270,
+        109.9375
+      ],
+      "flags": {},
+      "order": 9,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 166
+        },
+        {
+          "name": "audio",
+          "shape": 7,
+          "type": "AUDIO",
+          "link": 167
+        }
+      ],
+      "outputs": [
+        {
+          "name": "VIDEO",
+          "type": "VIDEO",
+          "links": [
+            165
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.32.0",
+        "Node name for S&R": "CreateVideo"
+      },
+      "widgets_values": [
+        24,
+        8
+      ]
+    },
+    {
+      "id": 78,
+      "type": "SaveVideo",
+      "pos": [
+        1534.5082743775135,
+        48.335029345701784
+      ],
+      "size": [
+        270,
+        357.78125
+      ],
+      "flags": {},
+      "order": 10,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "video",
+          "type": "VIDEO",
+          "link": 165
+        }
+      ],
+      "outputs": [
+        {
+          "name": "video",
+          "type": "VIDEO",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.32.0"
+      },
+      "widgets_values": [
+        "video/minimax-h3-turbo",
+        "auto",
+        "auto"
+      ]
+    },
+    {
+      "id": 79,
+      "type": "CCTechDualVAELoader",
+      "pos": [
+        903.4671261731579,
+        -403.0970193781772
+      ],
+      "size": [
+        336.640625,
+        133.9375
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "video_vae",
+          "type": "VAE",
+          "links": [
+            168
+          ]
+        },
+        {
+          "name": "audio_vae",
+          "type": "VAE",
+          "links": [
+            169
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-gguf-loader",
+        "ver": "1.0.1",
+        "Node name for S&R": "CCTechDualVAELoader"
+      },
+      "widgets_values": [
+        "minimax_h3_video_vae_fp16.safetensors",
+        "minimax_h3_audio_vae_fp32.safetensors"
+      ]
+    },
+    {
+      "id": 80,
+      "type": "CCTechClipProjLoader",
+      "pos": [
+        177.78673940753728,
+        -418.36519311210265
+      ],
+      "size": [
+        328.046875,
+        141.953125
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "links": [
+            170,
+            171
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-gguf-loader",
+        "ver": "1.0.1",
+        "Node name for S&R": "CCTechClipProjLoader"
+      },
+      "widgets_values": [
+        "qwen3vl_8b_fp8_scaled.safetensors",
+        "auto",
+        "mmh3-8b-ClipProj-v3-mlp.safetensors"
+      ]
+    }
+  ],
+  "links": [
+    [
+      159,
+      75,
+      0,
+      8,
+      0,
+      "LATENT"
+    ],
+    [
+      160,
+      75,
+      0,
+      51,
+      0,
+      "LATENT"
+    ],
+    [
+      161,
+      6,
+      0,
+      75,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      162,
+      7,
+      0,
+      75,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      163,
+      68,
+      0,
+      75,
+      3,
+      "LATENT"
+    ],
+    [
+      164,
+      73,
+      0,
+      75,
+      0,
+      "MODEL"
+    ],
+    [
+      165,
+      77,
+      0,
+      78,
+      0,
+      "VIDEO"
+    ],
+    [
+      166,
+      8,
+      0,
+      77,
+      0,
+      "IMAGE"
+    ],
+    [
+      167,
+      51,
+      0,
+      77,
+      1,
+      "AUDIO"
+    ],
+    [
+      168,
+      79,
+      0,
+      8,
+      1,
+      "VAE"
+    ],
+    [
+      169,
+      79,
+      1,
+      51,
+      1,
+      "VAE"
+    ],
+    [
+      170,
+      80,
+      0,
+      6,
+      0,
+      "CLIP"
+    ],
+    [
+      171,
+      80,
+      0,
+      7,
+      0,
+      "CLIP"
+    ]
+  ],
+  "groups": [
+    {
+      "id": 1,
+      "title": "Loaders",
+      "bounding": [
+        149.03320227519978,
+        -493.94593430779815,
+        1135.3429700039073,
+        261.03757516536433
+      ],
+      "color": "#3f789e",
+      "flags": {}
+    },
+    {
+      "id": 2,
+      "title": "Save",
+      "bounding": [
+        1514.9356881131998,
+        -187.925655472603,
+        305.0422276256443,
+        382.45627049311906
+      ],
+      "color": "#3f789e",
+      "flags": {}
+    },
+    {
+      "id": 3,
+      "title": "Sampler",
+      "bounding": [
+        643.0777407644214,
+        -217.35632425131726,
+        356.4138250250036,
+        609.4262900469166
+      ],
+      "color": "#3f789e",
+      "flags": {}
+    },
+    {
+      "id": 4,
+      "title": "Prompt",
+      "bounding": [
+        153.555533943543,
+        -210.57284231939354,
+        468.7534436213924,
+        486.6608303372658
+      ],
+      "color": "#3f789e",
+      "flags": {}
+    },
+    {
+      "id": 5,
+      "title": "Decode",
+      "bounding": [
+        1020.8404987703558,
+        -211.1811507399694,
+        254.8753026052974,
+        265.3999523582605
+      ],
+      "color": "#3f789e",
+      "flags": {}
+    }
+  ],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.8390545288824361,
+      "offset": [
+        93.53337352873538,
+        655.4430475223769
+      ]
+    },
+    "frontendVersion": "1.48.7"
+  },
+  "version": 0.4
+}

@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MiniMax H3 Studio</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop stop-color='%237c5cff'/%3E%3Cstop offset='1' stop-color='%233dd6e7'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-weight='800' font-size='28' text-anchor='middle' fill='white'%3EH3%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="h3-app">
+    <header class="h3-top">
+      <div class="h3-brand">
+        <div class="h3-logo">H3</div>
+        <div>
+          <h1>MiniMax H3 Studio</h1>
+          <p>本地文生视频 · 图生视频 · 参考生视频 · 人物替换 · 视频换人（Viggle）</p>
+        </div>
+      </div>
+      <div class="h3-status" id="status">
+        <span class="h3-pill">正在检测本地引擎…</span>
+      </div>
+    </header>
+
+    <main class="h3-layout">
+      <section class="h3-panel h3-composer">
+        <div class="h3-modes" id="modes"></div>
+
+        <section class="h3-engine" id="enginePanel" aria-label="生成引擎与提示词模板">
+          <div class="h3-engine-head">
+            <div class="h3-engine-title">
+              <span class="h3-engine-icon">⚡</span>
+              <b>引擎与提示词</b>
+              <span class="h3-mini" id="engineStatus">检查中…</span>
+            </div>
+            <span class="h3-engine-badge" id="telaBadge">Tela</span>
+          </div>
+          <div class="h3-grid">
+            <label class="h3-field">
+              <span>生成引擎</span>
+              <select id="engine"></select>
+            </label>
+            <label class="h3-field h3-field-wide">
+              <span>提示词模板</span>
+              <select id="promptTemplate"></select>
+            </label>
+          </div>
+          <p class="h3-mini h3-engine-hint" id="engineHint">自动模式会按画质、时长和所选 LoRA 选择最合适的引擎。</p>
+        </section>
+
+        <div class="h3-upload-box" id="dropzone">
+          <input type="file" id="fileInput" accept="image/png,image/jpeg,image/webp,image/bmp" multiple hidden>
+          <div class="h3-upload-empty" id="uploadEmpty">
+            <div class="h3-upload-icon">＋</div>
+            <div class="h3-upload-title" id="uploadTitle">上传图片</div>
+            <div class="h3-upload-hint" id="uploadHint">图1=首帧，图2（可选）=尾帧</div>
+          </div>
+          <div class="h3-thumbs" id="thumbs"></div>
+        </div>
+
+        <div class="h3-upload-box h3-video-upload" id="videoDropzone" hidden>
+          <input type="file" id="videoInput" accept="video/mp4,video/quicktime,video/webm,video/x-matroska,video/x-m4v,video/x-msvideo,.mp4,.mov,.mkv,.webm,.m4v,.avi" hidden>
+          <div class="h3-upload-empty" id="videoEmpty">
+            <div class="h3-upload-icon">▶</div>
+            <div class="h3-upload-title" id="videoEmptyTitle">上传源视频 · Viggle 动作参考</div>
+            <div class="h3-upload-hint" id="videoHint">把要替换人物的那段视频拖到这里，或点击选择 MP4 / MOV / WebM（建议 5–15 秒，最长 60 秒，400MB 内）</div>
+          </div>
+          <div class="h3-video-picked" id="videoPicked" hidden>
+            <video id="videoPreview" controls preload="metadata" playsinline></video>
+            <div class="h3-video-info">
+              <b id="videoName"></b>
+              <span id="videoMeta" class="h3-mini"></span>
+              <span class="h3-mini">动作、场景和运镜来自这段源视频；换进去的人物外观来自上方那张角色图。建议单人主体清晰、正面或全身，避免多人抢镜与大幅遮挡。</span>
+              <div class="h3-video-actions">
+                <button id="videoReplace" class="h3-chip-btn" type="button">更换视频</button>
+                <button id="videoRemove" class="h3-chip-btn" type="button">移除视频</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <label class="h3-label" for="idea">你想生成什么？</label>
+        <textarea id="idea" class="h3-textarea" rows="4" placeholder="例：雨夜的霓虹街头，一位穿黑色风衣的女孩慢慢回头，镜头缓慢推近，电影感，带雨声和环境声"></textarea>
+
+        <section class="h3-viggle" id="vigglePanel" hidden>
+          <div class="h3-camera-head">
+            <div class="h3-camera-title">
+              <span class="h3-camera-icon">🔄</span>
+              <span>视频换人 · Viggle Remake</span>
+              <span class="h3-camera-badge">Tela 8GB 预算 · 源视频动作迁移</span>
+            </div>
+          </div>
+          <p class="h3-camera-lead">把源视频里的人物整体替换成上方角色图中的主角，保留原视频的动作、镜头与场景。<b>请在上方“你想生成什么”写清目标成片里新主角的长相、穿着与动作</b>（如：长卷发红上衣女子低头微笑，再抬眼看猫）；留空提示词直接生成时，会按 Viggle 官方六段式模板自动写成片描述。无需额外 LoRA 或运镜。</p>
+          <div class="h3-grid">
+            <label class="h3-field">
+              <span>输出尺寸策略</span>
+              <select id="viggleSizeMode">
+                <option value="Megapixels">Megapixels · 按像素量省显存（推荐 8GB）</option>
+                <option value="Tela Default">Tela Default · 960×544</option>
+                <option value="Original">Original · 跟随源视频尺寸</option>
+                <option value="Custom">Custom · 使用下方画面预设的宽高</option>
+              </select>
+            </label>
+            <label class="h3-field">
+              <span>目标像素量（MP）<small>0.05–2.0</small></span>
+              <input id="viggleMegapixels" type="number" min="0.05" max="2.0" step="0.05" value="0.5">
+            </label>
+            <label class="h3-field">
+              <span>引导图像素量（MP）<small>0–2.0</small></span>
+              <input id="viggleGuide" type="number" min="0" max="2.0" step="0.05" value="0.25">
+            </label>
+            <label class="h3-field">
+              <span>生成帧数<small>0 = 自动整段 · 17n+5</small></span>
+              <input id="viggleFrames" type="number" min="0" max="10000" step="1" value="0" placeholder="0 = 自动整段">
+            </label>
+          </div>
+          <p class="h3-mini h3-viggle-hint" id="viggleEstimate">上传源视频后，这里会显示源视频信息与预计输出尺寸。</p>
+        </section>
+
+        <section class="h3-camera" id="cameraPanel" aria-label="运镜导演">
+          <div class="h3-camera-head">
+            <div class="h3-camera-title">
+              <span class="h3-camera-icon">🎥</span>
+              <span>运镜导演</span>
+              <span class="h3-camera-badge">55 个镜头模板 · Camera Motion LoRA</span>
+            </div>
+            <label class="h3-camera-toggle" title="开启后会用运镜 LoRA 和模板重写提示词">
+              <input type="checkbox" id="cameraApply">
+              <span class="h3-camera-toggle-ui"></span>
+              <span>启用运镜</span>
+            </label>
+          </div>
+          <p class="h3-camera-lead">选一个镜头，或直接写你的运镜。模板描述和触发词会自动注入提示词，也可继续手动修改。</p>
+          <div class="h3-camera-cats" id="cameraCategories" role="tablist" aria-label="运镜分类"></div>
+          <div class="h3-camera-grid">
+            <label class="h3-field h3-camera-preset-field">
+              <span>镜头模板</span>
+              <select id="cameraPreset"></select>
+            </label>
+            <label class="h3-field">
+              <span>运镜 LoRA</span>
+              <select id="cameraLora"></select>
+            </label>
+            <div class="h3-field h3-camera-strength-field">
+              <span>运镜强度 <small>（与下方 LoRA 强度同步）</small></span>
+              <div class="h3-camera-strength">
+                <button type="button" class="h3-chip-btn" data-camera-strength="0.8">0.8 稳</button>
+                <button type="button" class="h3-chip-btn" data-camera-strength="0.9">0.9 推荐</button>
+                <button type="button" class="h3-chip-btn" data-camera-strength="1.0">1.0 强</button>
+              </div>
+            </div>
+          </div>
+          <label class="h3-field h3-camera-motion-field">
+            <span>运镜描述 <small>（可编辑，会自动接在主体之后）</small></span>
+            <textarea id="cameraMotion" class="h3-textarea" rows="2" placeholder="例：The camera slowly pushes in toward the subject. 或选择上方模板自动填入"></textarea>
+          </label>
+          <div class="h3-camera-original" id="cameraOriginal" hidden></div>
+          <div class="h3-camera-foot">
+            <span class="h3-mini" id="cameraHint">不启用也不影响普通文生视频 / 图生视频；运镜仅支持这两种模式。</span>
+            <span class="h3-spacer"></span>
+            <button id="cameraTemplateBtn" class="h3-chip-btn" type="button">套用所选模板</button>
+            <button id="cameraClearBtn" class="h3-chip-btn" type="button">关闭运镜</button>
+          </div>
+        </section>
+
+        <div class="h3-row h3-row-buttons">
+          <button id="enhanceBtn" class="h3-btn h3-btn-ai" type="button">✨ AI 写提示词</button>
+          <button id="autoPromptBtn" class="h3-btn h3-btn-ghost" type="button">只生成提示词</button>
+          <span class="h3-spacer"></span>
+          <span class="h3-mini" id="promptHint">提示词会按 H3 格式自动补全镜头、光线、运动与声音</span>
+        </div>
+
+        <details class="h3-details" open>
+          <summary>正向提示词 <span class="h3-mini">可编辑</span></summary>
+          <textarea id="prompt" class="h3-textarea h3-mono" rows="7" placeholder="点击「AI 写提示词」自动生成，或直接粘贴你的提示词"></textarea>
+        </details>
+
+        <details class="h3-details">
+          <summary>负面提示词 <span class="h3-mini">低质量 / 畸形 / 闪烁 / 水印</span></summary>
+          <textarea id="negative" class="h3-textarea h3-mono" rows="3"></textarea>
+        </details>
+
+        <div class="h3-grid">
+          <label class="h3-field">
+            <span>画面比例</span>
+            <select id="preset"></select>
+          </label>
+          <label class="h3-field">
+            <span>时长</span>
+            <select id="duration">
+              <option value="5">约 5 秒（124 帧）</option>
+              <option value="6">约 6 秒（141 帧）</option>
+              <option value="8">约 8 秒（192 帧）</option>
+              <option value="10">约 10 秒（243 帧）</option>
+            </select>
+          </label>
+          <label class="h3-field">
+            <span>采样步数</span>
+            <input id="steps" type="number" min="1" max="60" value="8">
+          </label>
+          <label class="h3-field">
+            <span>CFG</span>
+            <input id="cfg" type="number" min="0.1" max="20" step="0.1" value="1.0">
+          </label>
+          <label class="h3-field">
+            <span>采样器</span>
+            <select id="sampler"></select>
+          </label>
+          <label class="h3-field">
+            <span>调度器</span>
+            <select id="scheduler"></select>
+          </label>
+          <label class="h3-field">
+            <span>随机种子</span>
+            <input id="seed" type="number" min="-1" max="2147483647" value="-1" title="-1 表示每次随机">
+          </label>
+          <label class="h3-field">
+            <span>参考图精度</span>
+            <select id="refSize">
+              <option value="match">match（省显存，推荐 8GB）</option>
+              <option value="max">max（身份更稳，更慢）</option>
+            </select>
+          </label>
+          <label class="h3-field h3-field-wide">
+            <span>LoRA 配置</span>
+            <select id="lora"></select>
+          </label>
+          <label class="h3-field">
+            <span>LoRA 强度</span>
+            <input id="loraStrength" type="number" min="0" max="2" step="0.05" value="1.0">
+          </label>
+        </div>
+        <div id="loraInfo" class="h3-lora-info"></div>
+
+        <label class="h3-switch">
+          <input type="checkbox" id="uncensored" checked>
+          <span class="h3-switch-track"><span></span></span>
+          <span class="h3-switch-copy">
+            <b>无审查模式</b>
+            <small>本地推理直出；仅移除审查型负面词，不改变模型能力与法律责任</small>
+          </span>
+        </label>
+
+        <div class="h3-actions">
+          <button id="generateBtn" class="h3-btn h3-btn-primary" type="button">🎬 开始生成</button>
+          <button id="resetBtn" class="h3-btn h3-btn-ghost" type="button">清空重置</button>
+          <span class="h3-spacer"></span>
+          <span class="h3-mini" id="modelHint"></span>
+        </div>
+        <div id="hint" class="h3-hint">首次生成会加载约 10GB 级模型，8GB 显存建议关闭其他游戏/剪辑软件，耐心等待。</div>
+      </section>
+
+      <section class="h3-panel h3-gallery">
+        <div class="h3-gallery-head">
+          <div>
+            <h2>草稿箱</h2>
+            <p class="h3-mini">生成完成后自动落入草稿箱；一键送入工作台做超分 / 补帧。</p>
+          </div>
+          <button id="refreshBtn" class="h3-btn h3-btn-ghost" type="button">刷新</button>
+        </div>
+        <div id="activeJobs" class="h3-jobs"></div>
+        <div id="drafts" class="h3-drafts"></div>
+      </section>
+    </main>
+  </div>
+  <div id="toast" class="h3-toast"></div>
+  <script src="app.js?v=20261228-prompt-guard"></script>
+</body>
+</html>

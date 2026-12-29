@@ -1,0 +1,829 @@
+{
+  "version": 1,
+  "source": "docs/camera-motion-guide.md",
+  "sourceSha256": "0b3642e38ea329f7a5f0233cd737234f6c0de0e01d6015f212bd8bc2e0a3333c",
+  "trigger": "camera motion",
+  "loraStrengthRange": [
+    0.8,
+    1.0
+  ],
+  "count": 55,
+  "categories": [
+    {
+      "id": "push",
+      "label": "推近 · Push-in",
+      "count": 12
+    },
+    {
+      "id": "pull",
+      "label": "拉远 · Pull-back",
+      "count": 6
+    },
+    {
+      "id": "pushpull",
+      "label": "推拉结合 · Push / Pull",
+      "count": 4
+    },
+    {
+      "id": "orbit",
+      "label": "环绕 · Orbit",
+      "count": 6
+    },
+    {
+      "id": "tracking",
+      "label": "跟随 · Tracking",
+      "count": 8
+    },
+    {
+      "id": "aerial",
+      "label": "航拍 · Aerial",
+      "count": 8
+    },
+    {
+      "id": "crane",
+      "label": "升降 · Crane",
+      "count": 4
+    },
+    {
+      "id": "pan",
+      "label": "横摇 / 滑轨 · Pan",
+      "count": 3
+    },
+    {
+      "id": "closeup",
+      "label": "特写 · Close-up",
+      "count": 4
+    }
+  ],
+  "presets": [
+    {
+      "id": "cam-push-01",
+      "index": 1,
+      "localIndex": 1,
+      "category": "push",
+      "categoryLabel": "推近 · Push-in",
+      "title": "屋顶格斗 · 慢推 + 微手持",
+      "tags": [
+        "武术",
+        "夜景"
+      ],
+      "motion": "slow push-in to medium shot transitioning to slight pull-back as the subject falls",
+      "originalPrompt": "camera motion, a woman and a man in athletic wear, engaged in a dynamic rooftop martial arts fight with punches and defensive blocks, nighttime urban cityscape background, slow push-in to medium shot transitioning to slight pull-back as the woman falls, cinematic teal-orange grading, water droplet effects, sharp 4k, high production quality"
+    },
+    {
+      "id": "cam-push-02",
+      "index": 2,
+      "localIndex": 2,
+      "category": "push",
+      "categoryLabel": "推近 · Push-in",
+      "title": "屋顶对战 · 慢推 + 横移跟拍",
+      "tags": [
+        "武术",
+        "雨夜"
+      ],
+      "motion": "slow push-in combined with a subtle lateral tracking move following the fighters' footwork",
+      "originalPrompt": "camera motion, a woman and a man in athletic wear, engaged in an intense martial arts sparring exchange on a wet rooftop at night, slow push-in combined with a subtle lateral tracking move following the fighters' footwork, cinematic teal-orange color grading, shallow depth of field, 4k, high quality"
+    },
+    {
+      "id": "cam-push-03",
+      "index": 3,
+      "localIndex": 3,
+      "category": "push",
+      "categoryLabel": "推近 · Push-in",
+      "title": "仓库武术 · 推近 + 微环绕",
+      "tags": [
+        "武术",
+        "工业废墟"
+      ],
+      "motion": "slow push-in with slight orbit around the fighters",
+      "originalPrompt": "camera motion, two men in martial arts stances, facing each other in a tense standoff, abandoned industrial warehouse with peeling walls and debris, slow push-in with slight orbit around the fighters, cinematic god rays through windows, moody atmospheric lighting, 4k, high quality"
+    },
+    {
+      "id": "cam-push-04",
+      "index": 4,
+      "localIndex": 4,
+      "category": "push",
+      "categoryLabel": "推近 · Push-in",
+      "title": "仓库格斗 · 推近至颈部特写",
+      "tags": [
+        "武术",
+        "尘土光束"
+      ],
+      "motion": "slow push-in to tight close-up on the neck grab",
+      "originalPrompt": "camera motion, two martial artists in a dynamic kung fu fight, exchanging punches and kicks, blocking and dodging, abandoned industrial warehouse with dust and light beams, slow push-in to tight close-up on neck grab, cinematic dramatic lighting, 4k, high quality"
+    },
+    {
+      "id": "cam-push-05",
+      "index": 5,
+      "localIndex": 5,
+      "category": "push",
+      "categoryLabel": "推近 · Push-in",
+      "title": "工业对决 · 推近推进",
+      "tags": [
+        "黑西装 vs 蓝夹克",
+        "烟雾"
+      ],
+      "motion": "slow push-in dolly moving forward as the fighting intensifies from striking to grappling",
+      "originalPrompt": "camera motion, two men in a brutal hand-to-hand fight, one in black suit with white gloves throwing punches at opponent in blue jacket, gritty industrial warehouse interior with metal scaffolding and atmospheric haze, slow push-in dolly moving forward as the combat intensifies from striking to grappling, cinematic action drama, moody low-key lighting, 4k, high quality, sharp detail"
+    },
+    {
+      "id": "cam-push-06",
+      "index": 6,
+      "localIndex": 6,
+      "category": "push",
+      "categoryLabel": "推近 · Push-in",
+      "title": "沙漠女战士 · 推近至特写",
+      "tags": [
+        "奇幻",
+        "金色时刻"
+      ],
+      "motion": "slow push-in to close-up then dramatic pull-back to wide reveal",
+      "originalPrompt": "camera motion, slow push-in to close-up then dramatic pull-back to wide reveal, multiple female warriors in ornate fantasy armor and flowing robes, standing in formation across desert sand dunes before colossal ancient mechanical ruins, cinematic tracking shot with smooth dolly movement, photorealistic 3D render with golden hour lighting and warm amber color grade, 1080p, high quality AI-generated footage"
+    },
+    {
+      "id": "cam-push-07",
+      "index": 7,
+      "localIndex": 7,
+      "category": "push",
+      "categoryLabel": "推近 · Push-in",
+      "title": "汉服巷弄 · 低角度推近跟拍",
+      "tags": [
+        "古风",
+        "夜景灯笼"
+      ],
+      "motion": "slow push-in and low-angle tracking shot with a slight tilt-down toward the feet then pull-back to a wide two-shot",
+      "originalPrompt": "camera motion, slow push-in and low-angle tracking shot, two figures in traditional Chinese robes facing each other in a tense emotional confrontation, ancient stone alleyway at night with warm lantern lighting, cinematic dolly-in with tilt-down to feet then pull-back to wide two-shot, photorealistic AI-generated footage, dramatic teal-orange color grading, 4k, high quality"
+    },
+    {
+      "id": "cam-push-08",
+      "index": 8,
+      "localIndex": 8,
+      "category": "push",
+      "categoryLabel": "推近 · Push-in",
+      "title": "屋顶对决 · 急推变焦",
+      "tags": [
+        "武术",
+        "霓虹天际线"
+      ],
+      "motion": "aggressive push-in dolly zoom from wide to extreme close-up",
+      "originalPrompt": "camera motion, a woman and a man in athletic wear, engaged in an intense rooftop martial arts fight, exchanging strikes and grappling, nighttime city skyline with glowing skyscrapers, aggressive push-in dolly zoom from wide to extreme close-up, cinematic teal-orange grading, dynamic action, 4k, high quality"
+    },
+    {
+      "id": "cam-push-09",
+      "index": 9,
+      "localIndex": 9,
+      "category": "push",
+      "categoryLabel": "推近 · Push-in",
+      "title": "雪亭对峙 · 推近穿过柳枝",
+      "tags": [
+        "古风",
+        "水墨雪景"
+      ],
+      "motion": "slow push-in through foreground willow leaves transitioning to extreme close-up",
+      "originalPrompt": "camera motion, two figures in traditional Chinese robes, standing and facing each other inside a snow-covered pavilion, serene winter lakeside with willow branches and misty mountains, slow push-in through foreground willow leaves transitioning to extreme close-up of a hand holding a folding fan revealing a man's face, ethereal ink-wash painting aesthetic, soft cool-toned lighting, 4k, high quality"
+    },
+    {
+      "id": "cam-push-10",
+      "index": 10,
+      "localIndex": 10,
+      "category": "push",
+      "categoryLabel": "推近 · Push-in",
+      "title": "微缩四季造景 · 推近滑轨",
+      "tags": [
+        "微距",
+        "桌面 diorama"
+      ],
+      "motion": "slow push-in dolly glide across the diorama surface revealing each season transition",
+      "originalPrompt": "camera motion, a miniature seasonal village diorama on a desk, transforming through autumn, winter, and spring with changing foliage and weather effects, office desk environment with computer monitor and stationery, slow push-in dolly glide across the diorama surface revealing each season transition, whimsical miniature aesthetic, soft natural lighting, 4k, high quality"
+    },
+    {
+      "id": "cam-push-11",
+      "index": 11,
+      "localIndex": 11,
+      "category": "push",
+      "categoryLabel": "推近 · Push-in",
+      "title": "都市建筑 · 仰推环绕",
+      "tags": [
+        "城市",
+        "云层"
+      ],
+      "motion": "rising upward through a dense urban canyon then orbiting around a central skyscraper, dramatic tilt-up combined with aerial orbit and push-in toward the building facade",
+      "originalPrompt": "camera motion, towering skyscrapers and modern cityscape, rising upward through dense urban canyon then orbiting around a central skyscraper, metropolitan downtown with glass high-rises and cloudy sky, dramatic tilt-up combined with aerial orbit and push-in toward building facade, cinematic drone cinematography, dynamic motion blur, 4k, high quality"
+    },
+    {
+      "id": "cam-push-12",
+      "index": 12,
+      "localIndex": 12,
+      "category": "push",
+      "categoryLabel": "推近 · Push-in",
+      "title": "废弃仓库 · 手持推近",
+      "tags": [
+        "动作",
+        "烟雾顶光"
+      ],
+      "motion": "dynamic handheld camera with slight push-in following the action",
+      "originalPrompt": "camera motion, two men in a brutal hand-to-hand combat fight, exchanging punches and blocking strikes, dimly lit industrial warehouse with metal scaffolding, dynamic handheld camera with slight push-in following the action, atmospheric smoke and dramatic overhead lighting, cinematic action style, sharp detail, high quality"
+    },
+    {
+      "id": "cam-pull-01",
+      "index": 13,
+      "localIndex": 1,
+      "category": "pull",
+      "categoryLabel": "拉远 · Pull-back",
+      "title": "仓库武术 · 拉远 + 轻环绕",
+      "tags": [
+        "工业",
+        "体积光"
+      ],
+      "motion": "slow pull-back combined with gentle orbit around the fighters revealing the full scale of the environment",
+      "originalPrompt": "camera motion, two men in a dynamic martial arts fight, exchanging kicks and punches with defensive blocks and dodges, inside a vast abandoned industrial warehouse with crumbling pillars and dramatic shafts of sunlight, slow pull-back combined with gentle orbit around the fighters revealing the full scale of the environment, cinematic gritty texture, natural volumetric lighting, high production quality"
+    },
+    {
+      "id": "cam-pull-02",
+      "index": 14,
+      "localIndex": 2,
+      "category": "pull",
+      "categoryLabel": "拉远 · Pull-back",
+      "title": "工业对决 · 特写拉远至全景",
+      "tags": [
+        "黑色电影 noir"
+      ],
+      "motion": "slow dramatic pull-back from a tight close-up to a wide establishing shot revealing the full environment",
+      "originalPrompt": "camera motion, two men in a tense physical confrontation, one in a black suit throwing a punch at a man in a blue jacket who blocks and grapples back, dimly lit industrial warehouse with metal scaffolding and hanging fluorescent lights, atmospheric smoke and wet concrete floor, slow dramatic pull-back from a tight close-up to a wide establishing shot revealing the full environment, cinematic noir aesthetic, high contrast lighting, moody and gritty, sharp detail, 4k quality"
+    },
+    {
+      "id": "cam-pull-03",
+      "index": 15,
+      "localIndex": 3,
+      "category": "pull",
+      "categoryLabel": "拉远 · Pull-back",
+      "title": "沙漠废土 · 拉远揭示",
+      "tags": [
+        "后末日",
+        "暖金色"
+      ],
+      "motion": "dynamic tracking shot with low-angle close-up on the wheels then pulling back to follow the ascent",
+      "originalPrompt": "camera motion, a post-apocalyptic warrior in a metal mask and brown cloak, racing a rusted quad bike across desert dunes, kicking up dust while pursued by an old sedan, vast arid wasteland with rocky ridges, dynamic tracking shot with low-angle close-up on wheels then pulling back to follow the ascent, cinematic action, warm golden tones, dust particles, 4k, high quality"
+    },
+    {
+      "id": "cam-pull-04",
+      "index": 16,
+      "localIndex": 4,
+      "category": "pull",
+      "categoryLabel": "拉远 · Pull-back",
+      "title": "现代中庭 · 垂直下降",
+      "tags": [
+        "建筑",
+        "光线"
+      ],
+      "motion": "aerial drone descent with smooth downward tilt and forward tracking through the central void",
+      "originalPrompt": "camera motion, a modern architectural atrium with concentric circular balconies, descending vertically through the central void, revealing escalators and glass-paneled walkways below, aerial drone descent with smooth downward tilt and forward tracking, sleek contemporary interior, clean lines, bright natural lighting, 4k, high quality"
+    },
+    {
+      "id": "cam-pull-05",
+      "index": 17,
+      "localIndex": 5,
+      "category": "pull",
+      "categoryLabel": "拉远 · Pull-back",
+      "title": "城市夜景大桥 · 航拍拉远",
+      "tags": [
+        "都市",
+        "光轨"
+      ],
+      "motion": "aerial drone pull-back revealing the full scale of the bridge and skyline with smooth ascending reveal motion",
+      "originalPrompt": "camera motion, a massive illuminated cable-stayed bridge spanning a wide river through a glowing modern metropolis at night, aerial drone pull-back revealing the full scale of the bridge and city skyline with light trails from traffic, smooth ascending reveal shot, cinematic color grading, 4k, high quality"
+    },
+    {
+      "id": "cam-pull-06",
+      "index": 18,
+      "localIndex": 6,
+      "category": "pull",
+      "categoryLabel": "拉远 · Pull-back",
+      "title": "庄园卧室 · 推拉结合",
+      "tags": [
+        "哥特",
+        "霓虹粉"
+      ],
+      "motion": "slow forward dolly push-in then cut to a static wide aerial drone shot",
+      "originalPrompt": "camera motion, no visible subject, establishing shots of interior and exterior spaces, gothic mansion hallway, cozy bedroom with neon-lit nightstand, surreal pink forest landscape, slow forward dolly push-in then cut to static wide aerial drone shot, cinematic color-graded with magenta-cyan palette, 4k, high quality"
+    },
+    {
+      "id": "cam-pushpull-01",
+      "index": 19,
+      "localIndex": 1,
+      "category": "pushpull",
+      "categoryLabel": "推拉结合 · Push / Pull",
+      "title": "屋顶对决 · 推近转拉远",
+      "tags": [
+        "武术",
+        "湿天台"
+      ],
+      "motion": "slow push-in transitioning to a tighter two-shot with slight orbit",
+      "originalPrompt": "camera motion, a man and a woman in athletic wear, sparring in a martial arts stance on a wet rooftop, night city skyline with glowing bokeh lights, slow push-in transitioning to a tighter two-shot with slight orbit, cinematic dramatic lighting, 4k, high quality"
+    },
+    {
+      "id": "cam-pushpull-02",
+      "index": 20,
+      "localIndex": 2,
+      "category": "pushpull",
+      "categoryLabel": "推拉结合 · Push / Pull",
+      "title": "工业对决 · 推近后拉远",
+      "tags": [
+        "黑西装",
+        "烟雾蒸汽"
+      ],
+      "motion": "slow pull-back revealing the wider environment then a subtle push-in",
+      "originalPrompt": "camera motion, two men in a tense martial arts confrontation, one in black suit with sunglasses and white gloves exchanging punches and blocks with a man in blue jacket, dimly lit industrial warehouse interior filled with smoke and steam, slow pull-back revealing wider environment then subtle push-in, cinematic dramatic lighting, atmospheric haze, high production quality, sharp focus, moody noir aesthetic"
+    },
+    {
+      "id": "cam-pushpull-03",
+      "index": 21,
+      "localIndex": 3,
+      "category": "pushpull",
+      "categoryLabel": "推拉结合 · Push / Pull",
+      "title": "沙漠女战士 · 推拉全景",
+      "tags": [
+        "奇幻",
+        "金色时刻"
+      ],
+      "motion": "slow push-in to close-up then dramatic pull-back to wide reveal",
+      "originalPrompt": "camera motion, slow push-in to close-up then dramatic pull-back to wide reveal, multiple female warriors in ornate fantasy armor and flowing robes, standing in formation across desert sand dunes before colossal ancient mechanical ruins, cinematic tracking shot with smooth dolly movement, photorealistic 3D render with golden hour lighting and warm amber color grade, 1080p, high quality AI-generated footage"
+    },
+    {
+      "id": "cam-pushpull-04",
+      "index": 22,
+      "localIndex": 4,
+      "category": "pushpull",
+      "categoryLabel": "推拉结合 · Push / Pull",
+      "title": "峡谷航拍 · 拉远收尾",
+      "tags": [
+        "自然",
+        "航拍"
+      ],
+      "motion": "aerial drone pull-back ascending reveal shot from close-up to wide vista",
+      "originalPrompt": "camera motion, a traditional arched wooden covered bridge and a winding mountain canyon river, spanning a rocky stream with lush green forested cliffs, aerial drone pull-back ascending reveal shot from close-up to wide vista, cinematic natural lighting, vivid colors, 4k, high quality"
+    },
+    {
+      "id": "cam-orbit-01",
+      "index": 23,
+      "localIndex": 1,
+      "category": "orbit",
+      "categoryLabel": "环绕 · Orbit",
+      "title": "屋顶对决 · 平滑环绕",
+      "tags": [
+        "武术",
+        "霓虹"
+      ],
+      "motion": "slow smooth orbit around the pair from left to right",
+      "originalPrompt": "camera motion, man and woman in athletic wear, sparring with punches and kicks in martial arts stances, wet rooftop at night, city skyline with neon lights in background, slow smooth orbit around the pair from left to right, cinematic color grading, shallow depth of field, 4k, high quality"
+    },
+    {
+      "id": "cam-orbit-02",
+      "index": 24,
+      "localIndex": 2,
+      "category": "orbit",
+      "categoryLabel": "环绕 · Orbit",
+      "title": "仓库武术 · 环绕 + 推拉",
+      "tags": [
+        "工业",
+        "desaturated"
+      ],
+      "motion": "slow orbiting camera around the fighters with subtle push-in and pull-back",
+      "originalPrompt": "camera motion, two martial artists in a dynamic kung fu fight, exchanging punches and kicks, blocking and dodging, abandoned industrial warehouse with debris and sunbeams through windows, slow orbiting camera around the fighters with subtle push-in and pull-back, cinematic desaturated color grade with high contrast, 4k, sharp detail, dramatic volumetric lighting"
+    },
+    {
+      "id": "cam-orbit-03",
+      "index": 25,
+      "localIndex": 3,
+      "category": "orbit",
+      "categoryLabel": "环绕 · Orbit",
+      "title": "仓库对决 · 环绕推近",
+      "tags": [
+        "工业",
+        "光柱"
+      ],
+      "motion": "slow orbit around the subjects with subtle push-in",
+      "originalPrompt": "camera motion, two martial artists in a dynamic kung fu fight, exchanging punches and kicks, blocking and dodging, abandoned industrial warehouse with dust particles in god rays, slow orbit around subjects with subtle push-in, cinematic lighting, 4k, high quality"
+    },
+    {
+      "id": "cam-orbit-04",
+      "index": 26,
+      "localIndex": 4,
+      "category": "orbit",
+      "categoryLabel": "环绕 · Orbit",
+      "title": "机械蜻蜓 · 环绕跟随",
+      "tags": [
+        "奇幻",
+        "航拍"
+      ],
+      "motion": "aerial tracking shot following the subject with smooth gimbal glide and slight push-in",
+      "originalPrompt": "camera motion, a young woman riding a giant mechanical dragonfly, soaring through the air gripping the controls, lush green outdoor landscape below, aerial tracking shot following subject with smooth gimbal glide and slight push-in, cinematic CGI, vibrant colors, 4k, high quality"
+    },
+    {
+      "id": "cam-orbit-05",
+      "index": 27,
+      "localIndex": 5,
+      "category": "orbit",
+      "categoryLabel": "环绕 · Orbit",
+      "title": "钢铁战车 · 环绕跟拍",
+      "tags": [
+        "古装科幻",
+        "战场"
+      ],
+      "motion": "dynamic tracking shot with lateral pan and speed blur",
+      "originalPrompt": "camera motion, two ancient Chinese noblemen in ornate armor and robes, riding a futuristic mechanical chariot at high speed, open battlefield with banners and mountains, dynamic tracking shot with lateral pan and speed blur, cinematic action, 4k, high production quality"
+    },
+    {
+      "id": "cam-orbit-06",
+      "index": 28,
+      "localIndex": 6,
+      "category": "orbit",
+      "categoryLabel": "环绕 · Orbit",
+      "title": "雪顶对决 · 拉远环绕",
+      "tags": [
+        "武侠奇幻",
+        "漩涡能量"
+      ],
+      "motion": "dynamic pull-back from close-up to wide establishing shot revealing the full environment",
+      "originalPrompt": "camera motion, two martial artists in white and dark robes, dueling with sword and fan atop a snow-covered pavilion surrounded by swirling vortex energy, misty mountain landscape with weeping willow, dynamic pull-back from close-up vortex to wide establishing shot revealing the full rooftop confrontation, cinematic wuxia fantasy style, ethereal atmospheric lighting, 4k, high quality"
+    },
+    {
+      "id": "cam-tracking-01",
+      "index": 29,
+      "localIndex": 1,
+      "category": "tracking",
+      "categoryLabel": "跟随 · Tracking",
+      "title": "屋顶格斗 · 手持推近跟拍",
+      "tags": [
+        "武术",
+        "雨夜霓虹"
+      ],
+      "motion": "dynamic handheld camera with push-in and slight tracking following the action",
+      "originalPrompt": "camera motion, a man and woman in athletic wear, engaged in intense martial arts combat with punches kicks and takedowns, nighttime rooftop with wet pavement reflecting neon city skyline, dynamic handheld camera with push-in and slight tracking following action, cinematic teal-orange color grading, sharp 4k, high quality"
+    },
+    {
+      "id": "cam-tracking-02",
+      "index": 30,
+      "localIndex": 2,
+      "category": "tracking",
+      "categoryLabel": "跟随 · Tracking",
+      "title": "屋顶对决 · 慢横移跟拍",
+      "tags": [
+        "武术",
+        "霓虹高楼"
+      ],
+      "motion": "slow lateral tracking shot from left to right",
+      "originalPrompt": "camera motion, a man and woman in athletic wear, sparring with martial arts punches and blocks on a wet rooftop, nighttime city skyline with neon-lit skyscrapers, slow lateral tracking shot from left to right, cinematic color grading, dramatic lighting, 4k, high quality"
+    },
+    {
+      "id": "cam-tracking-03",
+      "index": 31,
+      "localIndex": 3,
+      "category": "tracking",
+      "categoryLabel": "跟随 · Tracking",
+      "title": "工业对决 · 手持推近跟随",
+      "tags": [
+        "黑西装",
+        "烟雾"
+      ],
+      "motion": "dynamic handheld camera with slight push-in following the action",
+      "originalPrompt": "camera motion, two men in a brutal hand-to-hand fight, trading punches and grappling in close quarters, dimly lit industrial warehouse with smoke and metal scaffolding, dynamic handheld camera with slight push-in following the action, gritty cinematic texture, high contrast moody lighting, sharp 4k quality"
+    },
+    {
+      "id": "cam-tracking-04",
+      "index": 32,
+      "localIndex": 4,
+      "category": "tracking",
+      "categoryLabel": "跟随 · Tracking",
+      "title": "游乐场 · 手持转航拍",
+      "tags": [
+        "日常",
+        "阳光"
+      ],
+      "motion": "handheld tracking shot transitioning to high-angle drone pull-back orbit",
+      "originalPrompt": "camera motion, children and a young woman, playing and swinging in a sunny outdoor playground with sandbox and slide, handheld tracking shot transitioning to high-angle drone pull-back orbit, bright natural daylight, vibrant colors, vertical 9:16 composition, clear and sharp"
+    },
+    {
+      "id": "cam-tracking-05",
+      "index": 33,
+      "localIndex": 5,
+      "category": "tracking",
+      "categoryLabel": "跟随 · Tracking",
+      "title": "厨房 · 手持跟拍",
+      "tags": [
+        "美食",
+        "纪录片"
+      ],
+      "motion": "handheld camera with slight shake moving between scenes",
+      "originalPrompt": "camera motion, chefs and a martial artist in white traditional attire, cooking with wok fire and chopping vegetables then striking martial arts pose, professional commercial kitchen and indoor studio, handheld camera with slight shake moving between scenes, dynamic documentary-style editing, vertical 9:16 format, moderate quality"
+    },
+    {
+      "id": "cam-tracking-06",
+      "index": 34,
+      "localIndex": 6,
+      "category": "tracking",
+      "categoryLabel": "跟随 · Tracking",
+      "title": "森林徒步 · 跟拍小狗",
+      "tags": [
+        "自然",
+        "纪录片"
+      ],
+      "motion": "close-up push-in transitioning to tracking shot following from behind then cutting to a static medium shot",
+      "originalPrompt": "camera motion, hikers and a small white dog, trekking through a lush forest stream and wooded trail, stepping on mossy rocks, dense green forest with tall trees and rocky cliff walls, close-up push-in transitioning to tracking shot following from behind then cutting to a static medium shot with radial blur vignette effect, natural documentary style, vibrant colors, soft daylight, 4k, high quality"
+    },
+    {
+      "id": "cam-tracking-07",
+      "index": 35,
+      "localIndex": 7,
+      "category": "tracking",
+      "categoryLabel": "跟随 · Tracking",
+      "title": "岩洞探险 · 手持跟拍",
+      "tags": [
+        "探险",
+        "洞内"
+      ],
+      "motion": "handheld tracking shot following the subject then tilting up to macro on the stalactite",
+      "originalPrompt": "camera motion, a person in a yellow jacket and beige pants, walking through a dark cave passage, then close-up of a stalactite with a water droplet forming and hanging, underground cave environment with rocky formations, handheld tracking shot following subject then tilting up to macro on stalactite, intimate documentary style, dim atmospheric lighting with spotlight effect, vertical 9:16 aspect ratio, moderate quality"
+    },
+    {
+      "id": "cam-tracking-08",
+      "index": 36,
+      "localIndex": 8,
+      "category": "tracking",
+      "categoryLabel": "跟随 · Tracking",
+      "title": "骑马冲锋 · 跟拍推近",
+      "tags": [
+        "奇幻",
+        "能量隧道"
+      ],
+      "motion": "tracking/dolly push-in following the army from behind",
+      "originalPrompt": "camera motion, armored cavalry soldiers on horseback, charging forward in formation through a swirling vortex tunnel, carrying black banners, surreal spiraling energy corridor with glowing particles, tracking/dolly push-in following the army from behind, cinematic epic fantasy, 4k, high quality, dramatic atmospheric lighting"
+    },
+    {
+      "id": "cam-aerial-01",
+      "index": 37,
+      "localIndex": 1,
+      "category": "aerial",
+      "categoryLabel": "航拍 · Aerial",
+      "title": "山川瀑布 · 航拍下降",
+      "tags": [
+        "自然",
+        "云雾"
+      ],
+      "motion": "aerial drone descending over cloud-wrapped ridges, then slow aerial push-in, water-level tracking and a static wide",
+      "originalPrompt": "camera motion, majestic green mountain peaks and misty valleys, aerial drone descending over cloud-wrapped ridges, low-angle water-level shot of splashing stream, two hikers crossing stone bridge, mountain forest with flowing creek, slow aerial push-in, water-level tracking, static wide, cinematic natural lighting, 4k, high quality"
+    },
+    {
+      "id": "cam-aerial-02",
+      "index": 38,
+      "localIndex": 2,
+      "category": "aerial",
+      "categoryLabel": "航拍 · Aerial",
+      "title": "雄鹰悬崖 · 航拍跟随",
+      "tags": [
+        "自然",
+        "绿色峡谷"
+      ],
+      "motion": "aerial drone tracking shot following the bird then tilting down to a narrow mountain path",
+      "originalPrompt": "camera motion, a large eagle gliding with wings spread wide, soaring and descending over a lush green mountain cliffside, aerial drone tracking shot following the bird then tilting down to a narrow mountain path where hikers rest against steep rock walls, vertical 9:16 format, natural daylight, vivid colors, sharp detail"
+    },
+    {
+      "id": "cam-aerial-03",
+      "index": 39,
+      "localIndex": 3,
+      "category": "aerial",
+      "categoryLabel": "航拍 · Aerial",
+      "title": "峡谷天桥 · 航拍拉远",
+      "tags": [
+        "自然",
+        "河川"
+      ],
+      "motion": "aerial drone pull-back ascending reveal shot from close-up to wide vista",
+      "originalPrompt": "camera motion, a traditional arched wooden covered bridge and a winding mountain canyon river, spanning a rocky stream with lush green forested cliffs, aerial drone pull-back ascending reveal shot from close-up to wide vista, cinematic natural lighting, vivid colors, 4k, high quality"
+    },
+    {
+      "id": "cam-aerial-04",
+      "index": 40,
+      "localIndex": 4,
+      "category": "aerial",
+      "categoryLabel": "航拍 · Aerial",
+      "title": "哥特庄园 · 航拍下降 + 推近",
+      "tags": [
+        "哥特",
+        "粉色树林"
+      ],
+      "motion": "descending aerial drone and forward tracking shot revealing the scene",
+      "originalPrompt": "camera motion, a grand gothic mansion with pink-tinted trees and an ornate interior hallway, revealed through descending aerial drone and forward tracking shot, exterior grounds transitioning to arched corridor with glowing pink and teal lighting, cinematic surreal atmosphere, 4k, high quality"
+    },
+    {
+      "id": "cam-aerial-05",
+      "index": 41,
+      "localIndex": 5,
+      "category": "aerial",
+      "categoryLabel": "航拍 · Aerial",
+      "title": "都市峡谷 · 仰拍环绕",
+      "tags": [
+        "城市",
+        "航拍"
+      ],
+      "motion": "rising upward through a dense urban canyon then orbiting around a central skyscraper, dramatic tilt-up combined with aerial orbit and push-in toward the building facade",
+      "originalPrompt": "camera motion, towering skyscrapers and modern cityscape, rising upward through dense urban canyon then orbiting around a central skyscraper, metropolitan downtown with glass high-rises and cloudy sky, dramatic tilt-up combined with aerial orbit and push-in toward building facade, cinematic drone cinematography, dynamic motion blur, 4k, high quality"
+    },
+    {
+      "id": "cam-aerial-06",
+      "index": 42,
+      "localIndex": 6,
+      "category": "aerial",
+      "categoryLabel": "航拍 · Aerial",
+      "title": "城市大桥 · 航拍拉远",
+      "tags": [
+        "都市夜景",
+        "光轨"
+      ],
+      "motion": "aerial drone pull-back revealing the full scale of the bridge and skyline with smooth ascending reveal motion",
+      "originalPrompt": "camera motion, a massive illuminated cable-stayed bridge spanning a wide river through a glowing modern metropolis at night, aerial drone pull-back revealing the full scale of the bridge and city skyline with light trails from traffic, smooth ascending reveal shot, cinematic color grading, 4k, high quality"
+    },
+    {
+      "id": "cam-aerial-07",
+      "index": 43,
+      "localIndex": 7,
+      "category": "aerial",
+      "categoryLabel": "航拍 · Aerial",
+      "title": "机械蜻蜓 · 航拍跟随",
+      "tags": [
+        "奇幻",
+        "绿地"
+      ],
+      "motion": "aerial tracking shot following the subject with smooth gimbal glide and slight push-in",
+      "originalPrompt": "camera motion, a young woman riding a giant mechanical dragonfly, soaring through the air gripping the controls, lush green outdoor landscape below, aerial tracking shot following subject with smooth gimbal glide and slight push-in, cinematic CGI, vibrant colors, 4k, high quality"
+    },
+    {
+      "id": "cam-aerial-08",
+      "index": 44,
+      "localIndex": 8,
+      "category": "aerial",
+      "categoryLabel": "航拍 · Aerial",
+      "title": "峡谷收尾 · 航拍拉远",
+      "tags": [
+        "自然",
+        "岩壁"
+      ],
+      "motion": "aerial drone pull-back ascending reveal shot from close-up to wide vista",
+      "originalPrompt": "camera motion, a winding mountain canyon river, spanning a rocky stream with lush green forested cliffs, aerial drone pull-back ascending reveal shot from close-up to wide vista, cinematic natural lighting, vivid colors, 4k, high quality"
+    },
+    {
+      "id": "cam-crane-01",
+      "index": 45,
+      "localIndex": 1,
+      "category": "crane",
+      "categoryLabel": "升降 · Crane",
+      "title": "城市天际线 · 仰升降",
+      "tags": [
+        "城市",
+        "云层"
+      ],
+      "motion": "rising upward through a dense urban canyon then orbiting around a central skyscraper, dramatic tilt-up combined with aerial orbit and push-in toward the building facade",
+      "originalPrompt": "camera motion, towering skyscrapers and modern cityscape, rising upward through dense urban canyon then orbiting around a central skyscraper, metropolitan downtown with glass high-rises and cloudy sky, dramatic tilt-up combined with aerial orbit and push-in toward building facade, cinematic drone cinematography, dynamic motion blur, 4k, high quality"
+    },
+    {
+      "id": "cam-crane-02",
+      "index": 46,
+      "localIndex": 2,
+      "category": "crane",
+      "categoryLabel": "升降 · Crane",
+      "title": "汉服巷弄 · 低角度仰推",
+      "tags": [
+        "古风",
+        "灯笼夜景"
+      ],
+      "motion": "slow push-in and low-angle tracking shot with dolly-in, tilt-down to feet then pull-back to wide two-shot",
+      "originalPrompt": "camera motion, slow push-in and low-angle tracking shot, two figures in traditional Chinese robes facing each other in a tense emotional confrontation, ancient stone alleyway at night with warm lantern lighting, cinematic dolly-in with tilt-down to feet then pull-back to wide two-shot, photorealistic AI-generated footage, dramatic teal-orange color grading, 4k, high quality"
+    },
+    {
+      "id": "cam-crane-03",
+      "index": 47,
+      "localIndex": 3,
+      "category": "crane",
+      "categoryLabel": "升降 · Crane",
+      "title": "现代中庭 · 垂直下降",
+      "tags": [
+        "建筑",
+        "现代"
+      ],
+      "motion": "aerial drone descent with smooth downward tilt and forward tracking",
+      "originalPrompt": "camera motion, a modern architectural atrium with concentric circular balconies, descending vertically through the central void, revealing escalators and glass-paneled walkways below, aerial drone descent with smooth downward tilt and forward tracking, sleek contemporary interior, clean lines, bright natural lighting, 4k, high quality"
+    },
+    {
+      "id": "cam-crane-04",
+      "index": 48,
+      "localIndex": 4,
+      "category": "crane",
+      "categoryLabel": "升降 · Crane",
+      "title": "沙漠骑行 · 低角度跟拍",
+      "tags": [
+        "后末日",
+        "暖色"
+      ],
+      "motion": "dynamic tracking shot with low-angle close-up on the wheels then pulling back to follow",
+      "originalPrompt": "camera motion, a post-apocalyptic warrior in a metal mask and brown cloak, racing a rusted quad bike across desert dunes, kicking up dust while pursued by an old sedan, vast arid wasteland with rocky ridges, dynamic tracking shot with low-angle close-up on wheels then pulling back to follow the ascent, cinematic action, warm golden tones, dust particles, 4k, high quality"
+    },
+    {
+      "id": "cam-pan-01",
+      "index": 49,
+      "localIndex": 1,
+      "category": "pan",
+      "categoryLabel": "横摇 / 滑轨 · Pan",
+      "title": "屋顶对决 · 慢右摇",
+      "tags": [
+        "武术",
+        "雨夜"
+      ],
+      "motion": "slow push-in with slight pan-right and cinematic gimbal glide toward the fighters",
+      "originalPrompt": "camera motion, a woman and a man in athletic wear, practicing martial arts sparring on a wet rooftop at night, slow push-in with slight pan-right, cinematic gimbal glide toward the fighters, neon-lit city skyline backdrop with falling rain, dramatic high-contrast lighting, shallow depth of field, 4k, crisp and atmospheric quality"
+    },
+    {
+      "id": "cam-pan-02",
+      "index": 50,
+      "localIndex": 2,
+      "category": "pan",
+      "categoryLabel": "横摇 / 滑轨 · Pan",
+      "title": "庄园客厅 · 慢摇横移",
+      "tags": [
+        "哥特",
+        "粉色景观"
+      ],
+      "motion": "slow gimbal glide forward with subtle push-in and slight pan right across the room",
+      "originalPrompt": "camera motion, an opulent mansion living room interior, showcasing luxurious furniture and decor, no people present, grand living space with sofas, ottoman, and large windows revealing surreal pink foliage outside, slow gimbal glide forward with subtle push-in and slight pan right across the room, cinematic color grading with dramatic magenta-blue contrast lighting, elegant and atmospheric, 4k, high quality"
+    },
+    {
+      "id": "cam-pan-03",
+      "index": 51,
+      "localIndex": 3,
+      "category": "pan",
+      "categoryLabel": "横摇 / 滑轨 · Pan",
+      "title": "微缩花溪 · 慢摇滑轨",
+      "tags": [
+        "微距",
+        "桌面造景"
+      ],
+      "motion": "slow gimbal glide forward and gentle pan right across the detailed tabletop scene",
+      "originalPrompt": "camera motion, a miniature diorama of a blossoming stream landscape with cherry trees, flowers, and a white egret, displayed on a desk among office items, slow gimbal glide forward and gentle pan right across the detailed tabletop scene, shallow depth of field, warm natural sunlight, soft focus background, dreamy miniature aesthetic, 4k, high quality"
+    },
+    {
+      "id": "cam-closeup-01",
+      "index": 52,
+      "localIndex": 1,
+      "category": "closeup",
+      "categoryLabel": "特写 · Close-up",
+      "title": "青蛙池塘 · 拉远微距",
+      "tags": [
+        "微距",
+        "桌面池塘"
+      ],
+      "motion": "smooth pull-back revealing wider scene then rapid motion blur tracking the dragonfly",
+      "originalPrompt": "camera motion, a small green frog perched on a rock in a miniature indoor pond, watching a dragonfly hover and land on a reed leaf, desktop diorama with lily pads mossy wood and office background, smooth pull-back revealing wider scene then rapid motion blur tracking the dragonfly, cinematic shallow depth of field, 4k, high quality"
+    },
+    {
+      "id": "cam-closeup-02",
+      "index": 53,
+      "localIndex": 2,
+      "category": "closeup",
+      "categoryLabel": "特写 · Close-up",
+      "title": "汉服折扇 · 特写揭示",
+      "tags": [
+        "古风",
+        "雪景"
+      ],
+      "motion": "slow push-in through foreground willow leaves transitioning to extreme close-up",
+      "originalPrompt": "camera motion, slow push-in through foreground willow leaves transitioning to extreme close-up of a hand holding a folding fan revealing a man's face, snow-covered pavilion, serene winter lakeside with willow branches and misty mountains, ethereal ink-wash painting aesthetic, soft cool-toned lighting, 4k, high quality"
+    },
+    {
+      "id": "cam-closeup-03",
+      "index": 54,
+      "localIndex": 3,
+      "category": "closeup",
+      "categoryLabel": "特写 · Close-up",
+      "title": "工业对决 · 特写推近",
+      "tags": [
+        "动作",
+        "烟雾"
+      ],
+      "motion": "slow push-in to tight close-up then pull-back to medium two-shot, handheld feel with subtle drift",
+      "originalPrompt": "camera motion, two men in a brutal close-quarters fight, one in black suit with white hand wraps grappling and striking opponent in blue jacket, dim industrial warehouse filled with smoke, slow push-in to tight close-up then pull-back to medium two-shot, handheld feel with subtle drift, gritty cinematic noir lighting, sharp 4k quality"
+    },
+    {
+      "id": "cam-closeup-04",
+      "index": 55,
+      "localIndex": 4,
+      "category": "closeup",
+      "categoryLabel": "特写 · Close-up",
+      "title": "岩洞钟乳石 · 微距特写",
+      "tags": [
+        "自然",
+        "探险"
+      ],
+      "motion": "close-up tilting up to macro on the stalactite",
+      "originalPrompt": "camera motion, close-up of a stalactite with a water droplet forming and hanging, underground cave environment with rocky formations, tilting up to macro on stalactite, intimate documentary style, dim atmospheric lighting with spotlight effect, vertical 9:16 aspect ratio, moderate quality"
+    }
+  ]
+}

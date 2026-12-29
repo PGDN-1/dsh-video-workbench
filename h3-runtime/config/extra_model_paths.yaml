@@ -1,0 +1,11 @@
+h3:
+  # start-h3.ps1 replaces __H3_MODELS_DIR__ at launch (H3_MODEL_DIR overrides
+  # <H3_ROOT>/models) and writes the resolved config under logs/.
+  base_path: __H3_MODELS_DIR__
+  diffusion_models: diffusion_models
+  text_encoders: text_encoders
+  vae: vae
+  loras: loras
+  clip_projections: clip_projections
+  latent_upscale_models: latent_upscale_models
+  model_patches: model_patches
